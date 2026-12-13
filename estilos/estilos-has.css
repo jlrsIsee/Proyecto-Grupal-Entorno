@@ -1,0 +1,84 @@
+/* Estilos generales de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; /* Azul muy clarito (AliceBlue) para el fondo */
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado y menú de navegación */
+header {
+    background-color: #2e8b57; /* Verde esmeralda principal */
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none; /* Quita los puntos de la lista */
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    color: white;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+nav li {
+    display: inline; /* Pone los elementos del menú uno al lado del otro */
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+nav li:hover {
+    background-color: #1e90ff; /* Azul brillante al pasar el ratón */
+}
+
+/* Contenido principal */
+main {
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto; /* Centra el contenido */
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-top: 5px solid #2e8b57; /* Borde superior verde esmeralda */
+}
+
+/* Imágenes */
+.hugo, .aficiones {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.hugo img, .aficiones img {
+    max-width: 100%;
+    width: 300px;
+    border-radius: 10px;
+    border: 3px solid #1e90ff; /* Marco azul alrededor de las fotos */
+}
+
+/* Títulos */
+.presentacion h2, .algo-mas h2 {
+    color: #2e8b57; /* Verde esmeralda */
+    border-bottom: 2px solid #1e90ff; /* Línea inferior azul */
+    padding-bottom: 5px;
+}
+
+/* Párrafos de texto */
+.parrafo p, .descripcion p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #1e90ff; /* Azul */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
